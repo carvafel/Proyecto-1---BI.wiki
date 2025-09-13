@@ -1,3 +1,7 @@
+[Repositorio del proyecto](https://github.com/carvafel/Proyecto-1---BI)
+[Notebook del proyecto](https://github.com/carvafel/Proyecto-1---BI/blob/main/analisis.ipynb)
+[Datos de prueba etiquetados por el modelo seleccionado (SVM)](https://github.com/carvafel/Proyecto-1---BI/blob/main/predicciones_test_svm.xlsx)
+
 # 1. Canvas de aprendizaje automático
 [Canvas en formato pdf](https://github.com/carvafel/Proyecto-1---BI/blob/main/CanvasML.pdf)
 
