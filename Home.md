@@ -93,3 +93,15 @@ Desempeño: aporta una línea base fuerte y muy veloz, sin embargo, suponer inde
 - Este tipo de modelo brilla con texto porque maneja muy bien espacios con muchísimas palabras/expresiones y aprende fronteras claras entre categorías. 
 
 Desempeño: es el mejor candidato porque combina alto acierto (98%) con buena generalización al maximizar el “margen” entre clases, tiende a cometer menos errores en textos nuevos. Además, los SVM lineales funcionan especialmente bien en texto, donde otras técnicas pueden sobreajustar; aquí se mantuvo estable en las tres etiquetas.
+
+
+***
+
+
+# 3. Trabajo en equipo
+
+
+
+***
+# 4. Video explicativo del proyecto y resultados
+[text](url)
