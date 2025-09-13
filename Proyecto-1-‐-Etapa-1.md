@@ -28,3 +28,32 @@ Cuantificamos el impacto de estas transformaciones, resultó en la reducción de
 
 - Dividimos el conjunto en 80% entrenamiento y 20% prueba manteniendo las proporciones por ODS (train=1939 / test=485). 
 - Usamos F1-macro como métrica principal (da el mismo peso a cada ODS), para no favorecer a la clase más grande.
+
+## 5) Modelos evaluados
+
+Probamos tres enfoques clásicos de clasificación de texto:
+
+
+### A) Regresión Logística (multiclase)
+
+- Precisión global cercana al 97% en el conjunto de prueba (F1-macro ≈ 0.966). En términos simples: acierta ~97 de cada 100 opiniones. 
+
+- En su matriz de confusión, por ejemplo, para ODS1 tuvo 97 aciertos y 4 errores; ODS3 172/7; ODS4 200/5. Esto muestra un rendimiento consistente en las tres etiquetas. 
+
+Desempeño: este modelo tiene un gran desempeño y comportamiento uniforme por clase, es una alternativa sólida y fácil de interpretar (pesos por término). La usamos como respaldo, que rinde casi como el SVM y aporta trazabilidad cuando necesitemos justificar decisiones con lenguaje llano.
+
+### B) Naïve Bayes Multinomial
+
+- F1-macro ≈ 0.906; accuracy ≈ 0.922. Es rápido y sirve como línea base. 
+
+- En ODS1 tuvo 74 aciertos y 27 errores (a veces confunde con pobreza vs. salud/educación), mientras que en ODS4 no falló en la muestra de prueba; ODS3 se comportó bien. 
+
+Desempeño: aporta una línea base fuerte y muy veloz, sin embargo, suponer independencia entre palabras lo hace menos fino para distinguir matices de ODS 1 frente a 3/4. Es ideal para prototipar o cuando el tiempo de cómputo sea crítico, pero no es el mejor para el corte final.
+
+### C) SVM lineal (entrenada con descenso estocástico)
+
+- Mejor desempeño general: F1-macro ≈ 0.975; accuracy ≈ 0.977. Es decir, roza el 98% de acierto. 
+
+- Este tipo de modelo brilla con texto porque maneja muy bien espacios con muchísimas palabras/expresiones y aprende fronteras claras entre categorías. 
+
+Desempeño: es el mejor candidato porque combina alto acierto (98%) con buena generalización al maximizar el “margen” entre clases, tiende a cometer menos errores en textos nuevos. Además, los SVM lineales funcionan especialmente bien en texto, donde otras técnicas pueden sobreajustar; aquí se mantuvo estable en las tres etiquetas.
