@@ -1,4 +1,4 @@
-### Proyecto 1: Analítica de Textos 
+# Proyecto 1: Analítica de Textos 
 
 ## 1) Introducción al problema
 
