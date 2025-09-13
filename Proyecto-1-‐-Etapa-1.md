@@ -23,3 +23,8 @@ En longitud y variabilidad, las opiniones tienen en promedio 108 palabras y 683 
 Para que el modelo se concentre en lo que sí diferencia a cada ODS, aplicamos un proceso de limpieza y normalización: pasamos todo a minúsculas, quitamos tildes, URLs, correos, menciones, números y signos, y unificamos espacios. Luego eliminamos stopwords en español (palabras muy frecuentes que no ayudan a distinguir clases, como “que”, “de”, “pero”). Finalmente, lematizamos/stemmeamos para consolidar formas de las palabras. Este pipeline reduce el “ruido” y hace los textos comparables entre sí.
 
 Cuantificamos el impacto de estas transformaciones, resultó en la reducción del tamaño del vocabulario que va de 14.061 (texto normalizado) a 10.785 (tras stopwords + lemas), y la longitud media desciende de 107.92 a 56.34 palabras. En otras palabras, filtramos términos poco informativos y nos quedamos con el corazón semántico que mejor separa ODS 1/3/4, sin perder significado. Además, consolidamos un dataset preparado y lo guardamos para la siguiente fase de vectorización y modelado.
+
+## 4) ¿Cómo medimos el éxito?
+
+- Dividimos el conjunto en 80% entrenamiento y 20% prueba manteniendo las proporciones por ODS (train=1939 / test=485). 
+- Usamos F1-macro como métrica principal (da el mismo peso a cada ODS), para no favorecer a la clase más grande.
