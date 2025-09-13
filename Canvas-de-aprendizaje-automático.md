@@ -1,60 +1,32 @@
 # Canvas de aprendizaje automático
 [Canvas en formato pdf](https://github.com/carvafel/Proyecto-1---BI/blob/main/CanvasML.pdf)
 
-## 1.1) Tarea de aprendizaje
+## Tarea de aprendizaje
 
-- Tipo: Clasificación supervisada de texto (multiclase).
+El modelo corresponde a un aprendizaje supervisado cuyo objetivo es predecir la clasificación de opiniones ciudadanas en una de tres categorías relacionadas con los ODS 1, ODS3 Y ODS4. Los posibles resultados son asignar automáticamente a cada opinión el ODS correspondiente. Estos resultados se observan de manera inmediata, ya sea cuando un ciudadano ingresa su opinión en la aplicación y el sistema responde en tiempo real, o cuando se procesan lotes de datos recolectados en ejercicios de participación ciudadana
 
-- Salida: etiqueta ODS 1/3/4 para cada opinión ciudadana.
+## Decisiones 
+Los resultados del modelo se convierten en decisiones procesables al permitir que entidades como el UNFPA y las administraciones locales identifiquen prioridades sociales de acuerdo con las opiniones de los ciudadanos. Esto facilita orientar la asignación de recursos hacia las problemáticas más relevantes, generar reportes automáticos de participación ciudadana y fundamentar las políticas públicas en información objetiva derivada de los datos analizados. 
 
-- Resultado: etiqueta ODS por opinión, disponible tras procesar el texto.
+## Propuesta de valor
 
-## 1.2) Decisiones 
+El beneficiario final es el Fondo de Población de las Naciones Unidas (UNFPA), así como gobiernos locales, organizaciones sociales y la ciudadanía en general. El problema que se aborda es la dificultad y el costo de analizar manualmente un gran volumen de opiniones, lo que retrasa la toma de decisiones y puede dejar de lado información valiosa. El riesgo para los beneficiarios radica en que una clasificación incorrecta de las opiniones podría orientar de manera equivocada la definición de políticas públicas o generar desconfianza en el sistema. 
 
-- Priorización: detectar rápidamente qué ODS concentra más menciones por territorio/actor para focalizar recursos.
+## Fuente de datos
 
-- Señales tempranas: picos de términos asociados a pobreza/salud/educación que motivan mesas de trabajo o campañas.
+Los datos provienen de opiniones recolectadas en procesos participativos territoriales y del conjunto de datos inicial entregado por el curso, que contiene opiniones previamente etiquetadas con los ODS correspondientes. También se pueden considerar fuentes complementarias como encuestas de participación ciudadana o repositorios abiertos de las Naciones Unidas. Estos datos son adecuados para cumplir el objetivo del análisis porque representan directamente la voz ciudadana en relación con los ODS. 
 
-- Seguimiento: comparar periodos (antes/después de intervenciones) para ver si cambian los patrones por ODS.
+## Simulación de impacto
+El modelo busca apoyar decisiones públicas correctas para ahorrar tiempo de análisis, alinear mejor las políticas con las necesidades ciudadanas y aumentar la legitimidad. Si se toman decisiones equivocadas, se corre el riesgo de políticas mal orientadas, sesgos y pérdida de credibilidad. El éxito se mide con un f1-score alto, especialmente en clases minoritarias, además de garantizar interpretabilidad, escalabilidad y equidad, evitando sesgos lingüísticos o sociodemográficos. 
 
-## 1.3) Propuesta de valor
+## Aprendizaje 
 
-- Beneficiario: UNFPA/entidades públicas que monitorean ODS y organizaciones que recogen participación ciudadana.
+El modelo puede usarse tanto en tiempo real como en procesamiento por lotes. En tiempo real, permite clasificar la opinión apenas es ingresada en la aplicación, mientras que en lotes facilita el análisis de grandes volúmenes de datos obtenidos en consultas ciudadanas. La frecuencia de uso será constante en la medida en que las instituciones realicen procesos de participación o reciban nuevos comentarios de los ciudadanos. 
 
-- Dolor actual: leer miles de opiniones es lento y costoso.
+## Construcción de modelos
 
-- Valor: clasificación automática con desempeño alto (≈97–98% en pruebas) que acelera análisis y facilita priorización; explicable por pesos de términos. 
+Para la construcción se requieren al menos tres modelos distintos con el fin de comparar su desempeño y seleccionar el más adecuado. El modelo debe actualizarse cuando se incorporen nuevos datos significativos o cuando se observe un deterioro en su rendimiento. El tiempo disponible para entrenar y evaluar el modelo es aproximadamente una semana dentro de la etapa 1, incluyendo las fases de preparación de los datos, ingeniería de características y evaluación de resultados.
 
-- Riesgos: sesgos del corpus (algún ODS subrepresentado), cambios de lenguaje o dominio, clasificaciones incorrectas.
+## Ingeniería de características
 
-## 1.4) Fuente de datos
-
-- Origen: archivo otorgado por el curso/encuestas ciudadanas proporcionados por el UNFPA llamado Datos_proyecto.xlsx con columnas textos y labels. solo etiquetas 1/3/4. 
-
-- Adecuación al objetivo: distribución por clase ODS 505 / 894 / 1025. EDA de longitudes confirma que hay señal suficiente para aprender patrones.
-
-## 1.5) Simulación de impacto
-
-- Beneficio si acierta: menos horas de lectura manual (de días a minutos), priorización con evidencia y explicaciones por términos.
-
-- Costo si se equivoca: priorizar un ODS equivocado en una zona/tema puede desviar recursos y perdida de credibilidad en la herramienta.
-
-## 1.6) Aprendizaje 
-
-- Modo: por lotes (carga periódica de nuevas opiniones) o bajo demanda.
-
-- Frecuencia: al ritmo de llegada de datos. Se aconseja rutina de evaluación y reentrenamiento cuando el dominio cambie (nuevos temas/zonas) o baje el F1.
-
-## 1.7) Contrucción de modelos
-
-- Modelos evaluados: Para la construcción se requieren al menos tres modelos distintos con el fin de comparar su desempeño y seleccionar el más adecuado. En este caso usamos SVM lineal, Regresión Logística y Naïve Bayes Multinomial 
-
-- Actualización: reentrenar cuando cambien temas/zonas o se degrade F1. Tiempo de ciclo razonable.
-
-- Tiempo para generar modelo: el tiempo disponible para entrenar y evaluar el modelo es aproximadamente una semana, incluyendo las fases de preparación de los datos, ingeniería de características y evaluación de resultados.
-
-## 1.8) Ingeniería de características
-
-- Variables: texto en español + etiqueta ODS (1/3/4).
-
-- Transformaciones clave: Normalización, tokenización, Stopwords ES, Lematización, Bag of Words y TF-IDF con unigramas+bigramas.
+Las variables que se utilizan en el modelo corresponden principalmente al texto de las opiniones ciudadanas. Las transformaciones incluyen normalización de texto (conversión a minúsculas y eliminación de caracteres especiales), tokenización y lematización, eliminación de stopwords en español y representación vectorial mediante métodos como Bag of Words, TF-IDF o embeddings. De manera complementaria, pueden considerarse variables adicionales como la longitud del texto o el número de palabras relacionadas con pobreza, salud y educación, que aportan a la diferenciación de clases. 
