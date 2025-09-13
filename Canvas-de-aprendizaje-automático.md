@@ -1,4 +1,5 @@
 # Canvas de aprendizaje automático
+[Canvas en formato pdf](https://github.com/carvafel/Proyecto-1---BI/blob/main/CanvasML.pdf)
 
 ## 1.1) Tarea de aprendizaje
 
