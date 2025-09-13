@@ -104,10 +104,50 @@ Desempeño: es el mejor candidato porque combina alto acierto (98%) con buena ge
 ***
 
 
-# 3. Trabajo en equipo
+# 3. Trabajo en equipo 
 
+### Roles, tareas y dedicación  
 
+**Manuel Felipe Carvajal**  
+- **Rol:** Líder de proyecto y de datos  
+- **Tareas:** Gestión del proyecto, definición de fechas de reuniones y pre-entregables, verificación de cargas de trabajo, subida de la entrega del grupo. Gestión y preparación de datos, organización en el repositorio.
+- **Horas dedicadas:** 20 horas  
+- **Algoritmo trabajado:** SVM lineal 
+- **Retos enfrentados:** Integrar datos de distintas fuentes y mantener consistencia en el repositorio.  
+- **Soluciones planteadas:** Definir un pipeline de limpieza estandarizado y reuniones cortas de verificación.  
+- **Uso de ChatGPT:** Apoyo para estructurar entregas, organizar argumentos y dar claridad a la redacción..  
+
+**Juanita Gil**  
+- **Rol:** Líder de analítica  
+- **Tareas:** Coordinación del modelado, validación de métricas, comparación de algoritmos y selección del modelo final.  
+- **Horas dedicadas:** 18 horas  
+- **Algoritmo trabajado:** Naive Bayes
+- **Retos enfrentados:** Alcanzar un f1-score alto en clases minoritarias.  
+- **Soluciones planteadas:** Ajuste de hiperparámetros y balanceo de clases con técnicas de re-muestra.  
+- **Uso de ChatGPT:** Apoyo para interpretar resultados, estructurar reportes y argumentar la elección del modelo.  
+
+**José David Martínez**  
+- **Rol:** Líder de negocio  
+- **Tareas:** Asegurar alineación con los ODS, plantear narrativa de negocio y preparar la justificación del impacto del modelo.  
+- **Horas dedicadas:** 15 horas  
+- **Algoritmo trabajado:** Regresión logística  
+- **Retos enfrentados:** Traducir métricas técnicas a implicaciones comprensibles para el negocio.  
+- **Soluciones planteadas:** Construcción de ejemplos prácticos y visualizaciones claras.  
+- **Uso de ChatGPT:** Apoyo para refinar la comunicación de resultados y estructurar los entregables escritos.  
+
+---
+
+#### Distribución de puntos (100 en total)  
+- Manuel Felipe Carvajal: 34 puntos
+- Juanita Gil: 33 puntos 
+- José David Martínez: 33 puntos
+
+---
+
+#### Puntos a mejorar para la siguiente entrega  
+- Consolidar un calendario más estricto para evitar acumulación de tareas al final.  
+- Programar reuniones frecuentemente para validar los avances de cada uno.
 
 ***
 # 4. Video explicativo del proyecto y resultados
-[text](url)
+[link del video](https://www.youtube.com/watch?v=EnfUo8AV6lc&feature=youtu.be)
