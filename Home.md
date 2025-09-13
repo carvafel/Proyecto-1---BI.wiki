@@ -120,7 +120,7 @@ Desempeño: es el mejor candidato porque combina alto acierto (98%) con buena ge
 **Juanita Gil**  
 - **Rol:** Líder de analítica  
 - **Tareas:** Coordinación del modelado, validación de métricas, comparación de algoritmos y selección del modelo final.  
-- **Horas dedicadas:** 18 horas  
+- **Horas dedicadas:** 17 horas  
 - **Algoritmo trabajado:** Naive Bayes
 - **Retos enfrentados:** Alcanzar un f1-score alto en clases minoritarias.  
 - **Soluciones planteadas:** Ajuste de hiperparámetros y balanceo de clases con técnicas de re-muestra.  
@@ -129,7 +129,7 @@ Desempeño: es el mejor candidato porque combina alto acierto (98%) con buena ge
 **José David Martínez**  
 - **Rol:** Líder de negocio  
 - **Tareas:** Asegurar alineación con los ODS, plantear narrativa de negocio y preparar la justificación del impacto del modelo.  
-- **Horas dedicadas:** 15 horas  
+- **Horas dedicadas:** 17 horas  
 - **Algoritmo trabajado:** Regresión logística  
 - **Retos enfrentados:** Traducir métricas técnicas a implicaciones comprensibles para el negocio.  
 - **Soluciones planteadas:** Construcción de ejemplos prácticos y visualizaciones claras.  
