@@ -1,5 +1,58 @@
 [Repositorio del proyecto](https://github.com/carvafel/Proyecto-1---BI)
 
+# Etapa 2
+
+## Sección 5. (10%) Trabajo en equipo
+
+### 5.1. Distribución de roles y tareas
+
+El proyecto fue desarrollado por Manuel Felipe Carvajal, José David Martínez y Juanita Gil Arango, quienes asumieron responsabilidades diferenciadas según las fases técnicas y de documentación del trabajo.
+
+- **Manuel Felipe Carvajal – Líder de proyecto e Ingeniero de datos**  
+  Responsable de la gestión general del proyecto y de la construcción de la Sección 1 (Aumentación y reentrenamiento) y Sección 5 (Trabajo en equipo).  
+  Implementó la conexión con la API de OpenAI, generó los datos sintéticos y reentrenó el modelo SVM final (model_v2.pkl), verificando su desempeño y documentando las métricas (baseline_metrics.json, aug_metrics.json, comparacion_macro.csv).  
+  Además, estructuró el repositorio, verificó la reproducibilidad de los resultados y consolidó la documentación técnica.  
+  
+
+- **José David Martínez – Ingeniero de software responsable de la API y automatización**  
+  Desarrolló la Sección 2, encargándose del pipeline de modelado y de la API con FastAPI.  
+  Implementó los endpoints /predict y /retrain, gestionó la persistencia del modelo y automatizó el flujo de reentrenamiento del pipeline.  
+  También realizó pruebas con Postman y validó la correcta comunicación entre los componentes.  
+  
+
+- **Juanita Gil Arango – Ingeniera de software responsable del diseño y desarrollo de la aplicación final**  
+  Lideró la Sección 3 y 4, enfocadas en el diseño de la interfaz web y la visualización de resultados.  
+  Construyó la aplicación web conectada a la API, integró gráficos comparativos de métricas y elaboró el video demostrativo con el funcionamiento completo del sistema.  
+  Apoyó la documentación final y la organización de la wiki del proyecto.  
+  
+---
+
+### 5.2. Distribución de puntaje
+
+| Integrante | Rol principal | Puntos (%) |
+|-------------|----------------|-------------|
+| Manuel Felipe Carvajal | Líder de proyecto e Ingeniero de datos | 33% |
+| José David Martínez | Ingeniero de software – API y automatización | 33% |
+| Juanita Gil Arango | Ingeniera de software – aplicación y resultados | 34% |
+| Total |  | 100% |
+
+---
+
+### 5.3. Retos y aprendizajes
+
+Durante el desarrollo se enfrentaron varios desafíos técnicos:
+
+- Integrar la API de OpenAI sin comprometer la seguridad de la llave (OPENAI_API_KEY), aplicando buenas prácticas de manejo de variables de entorno.  
+- Garantizar la compatibilidad del pipeline TF-IDF + SVM en escenarios de reentrenamiento con lotes pequeños.  
+- Automatizar el flujo entre el modelo persistido y la API FastAPI para soportar predicciones y reentrenamientos en tiempo real.  
+- Coordinar la conexión entre el backend (API) y el frontend (aplicación web) manejando correctamente las políticas de CORS y las rutas para despliegue.
+
+La colaboración fue equilibrada y constante; cada integrante cumplió con sus entregables y participó en revisiones cruzadas de código, redacción y pruebas.  
+El equipo aprendió a mantener un flujo de desarrollo reproducible, con control de versiones limpio, gestión segura de credenciales y documentación estandarizada, consolidando así buenas prácticas de ingeniería de datos y software.
+
+------------
+
+
 [Notebook del proyecto](https://github.com/carvafel/Proyecto-1---BI/blob/main/analisis.ipynb)
 
 [Datos de prueba etiquetados por el modelo seleccionado (SVM)](https://github.com/carvafel/Proyecto-1---BI/blob/main/predicciones_test_svm.xlsx)
