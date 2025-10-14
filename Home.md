@@ -50,6 +50,10 @@ Durante el desarrollo se enfrentaron varios desafíos técnicos:
 La colaboración fue equilibrada y constante; cada integrante cumplió con sus entregables y participó en revisiones cruzadas de código, redacción y pruebas.  
 El equipo aprendió a mantener un flujo de desarrollo reproducible, con control de versiones limpio, gestión segura de credenciales y documentación estandarizada, consolidando así buenas prácticas de ingeniería de datos y software.
 
+### 5.4. Uso de IA
+
+Se usó IA para el entendimiento de los datos de las ODS con el cual el modelo de lenguaje convierte opiniones ciudadanas en señales cuantificables (clases 1, 3 y 4) y entrega métricas/probabilidades que ayudan a interpretar por qué un texto cae en cada categoría y a priorizar intervenciones. Tambien se usó IA para la conexión con el front y Docker con el clasificador que se publica como servicio FastAPI dentro de un contenedor. Y por ultimo se usó IA generativa para el reentrenamiento de la clase subrepresentada incorporando aprendizaje continuo con nuevos ejemplos y aumentación controlada (OpenAI) para balancear la clase minoritaria, elevando el recall sin perder precisión y manteniendo el modelo actualizado con datos reales.
+
 ------------
 
 
