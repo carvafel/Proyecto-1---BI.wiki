@@ -1,10 +1,15 @@
 [Repositorio del proyecto](https://github.com/carvafel/Proyecto-1---BI)
 
 # Etapa 2
+## Entregables
+[Documento etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/documentoEtapa2.pdf)
+[Video de resultados](https://www.youtube.com/watch?v=o6Jp0NnVFKY)
+[Notebook etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/etapa2.ipynb)
+[Código fuente etapa2 y 1](https://github.com/carvafel/Proyecto-1---BI)
 
 ## Sección 5. (10%) Trabajo en equipo
 
-[Documento etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/documentoEtapa2.pdf)
+
 ### 5.1. Distribución de roles y tareas
 
 El proyecto fue desarrollado por Manuel Felipe Carvajal, José David Martínez y Juanita Gil Arango, quienes asumieron responsabilidades diferenciadas según las fases técnicas y de documentación del trabajo.
