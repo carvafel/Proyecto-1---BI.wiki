@@ -2,10 +2,10 @@
 
 # Etapa 2
 ## Entregables
-[Documento etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/documentoEtapa2.pdf)
-[Video de resultados](https://www.youtube.com/watch?v=o6Jp0NnVFKY)
-[Notebook etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/etapa2.ipynb)
-[Código fuente etapa2 y 1](https://github.com/carvafel/Proyecto-1---BI)
+* [Documento etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/documentoEtapa2.pdf)
+* [Video de resultados](https://www.youtube.com/watch?v=o6Jp0NnVFKY)
+* [Notebook etapa 2](https://github.com/carvafel/Proyecto-1---BI/blob/main/etapa2.ipynb)
+* [Código fuente etapa2 y 1](https://github.com/carvafel/Proyecto-1---BI)
 
 ## Sección 5. (10%) Trabajo en equipo
 
